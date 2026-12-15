@@ -1,0 +1,11 @@
+# This is where I'm storing my COBOL experiments as I learn the language.
+
+## Sorta 50/50 playground/portfolio.
+
+I'm teaching myself COBOL because I find myself in the unique position of "having a lot of time to spend on my PC with minimal income and family members who simultaneously push me to support them more while making it more difficult to actually support them." While there is always the draw of "ooh haha this is important and fewer people are doing it which means i can get the Big Bucks," COBOL is still very much being used in vital systems, which means it's extremely important, fewer people are doing it, and if this infrastructure becomes unmaintainable while still not obsolete, *that would be VERY bad.*
+
+In my ideal world, I'd still work on various video games when I have the chance. I might even make enough from one of 'em to be able to afford to move into an apartment somewhere without having to worry about rent. The infrastructure still needs upkeep, though, and with my fascination with nearly-forgotten ways of conveying information, I figure I can at least help out some where I can. Heck, if I wind up working with COBOL as a day job, I might just keep the job regardless of any success from my passion projects.
+
+Of course, all that hinges on me *actually knowing how to program in COBOL.* So. This gets to be my archive of where I started and how I'm doing. Even if I just keep this private, I'd like to be able to keep records of exactly how and where I'm improving.
+
+Also, if at any point there is some "owo there was an AI in here contributing" baloney, it will be *entirely* Github's fault and I will be remedying that as soon as I can. I'm staying on my toes since the whole **"automatically turning on 'AI code contributions' regardless of whether AI code was actually implemented, then requiring users to opt out if they didn't want the accursed orange/white flower in their repos' contributors lists"** crapshoot, but I can't be 100% positive there won't be any other shady moves like that. For what it's worth, *I* am staunchly opposed to the usage of AI (as defined by people slapping trendy buzzwords onto everything) in any sort of creative endeavor. Yes, I'm counting COBOL coding as creative on the basis of "there is code being created." No generative models, no chatbots, no *nothing.*
